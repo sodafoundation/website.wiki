@@ -30,4 +30,4 @@
   - Docs
   - GitHub
   - Join Slack
-  - Trademark
+  - CCLA
